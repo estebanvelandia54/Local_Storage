@@ -1,0 +1,17 @@
+:root { --bg:#101418; --card:#1c242d; --text:#f3f6fa; --muted:#93a0b3; --accent:#7c5cff; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:system-ui,sans-serif; background:var(--bg); color:var(--text); padding:2rem 1rem; }
+.app { max-width:800px; margin:0 auto; }
+.sub { color:var(--muted); margin:.3rem 0 1.2rem; }
+.card, .buscar, .peli { background:var(--card); border-radius:14px; }
+.form { display:grid; gap:.6rem; padding:1rem; margin-bottom:1rem; }
+.form input, .form select, .form button, .buscar { font:inherit; border:0; border-radius:10px; padding:.7rem; }
+.form button { background:var(--accent); color:#fff; cursor:pointer; }
+.buscar { width:100%; color:var(--text); margin-bottom:1rem; padding:.8rem 1rem; }
+.grid { display:grid; gap:.7rem; }
+.peli { padding:1rem; display:flex; justify-content:space-between; gap:1rem; align-items:center; }
+.peli small { color:var(--muted); }
+.acciones { display:flex; gap:.4rem; }
+.acciones button { border:0; border-radius:8px; padding:.4rem .7rem; cursor:pointer; font:inherit; }
+.editar { background:#2d4a7a; color:#fff; }
+.borrar { background:#5a2430; color:#ffb4b4; }

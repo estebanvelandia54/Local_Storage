@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taller 2 · Películas + localStorage</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Mis películas</h1>
+    <p class="sub">CRUD persistente con localStorage</p>
+
+    <form id="form" class="card form">
+      <input id="titulo" placeholder="Título" required />
+      <input id="anio" type="number" placeholder="Año" min="1900" max="2030" required />
+      <select id="genero" required>
+        <option value="">Género</option>
+        <option>Acción</option>
+        <option>Drama</option>
+        <option>Comedia</option>
+        <option>Ciencia ficción</option>
+      </select>
+      <button type="submit">Guardar</button>
+    </form>
+
+    <input id="buscar" class="buscar" placeholder="Buscar por título..." />
+    <section id="grid" class="grid"></section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
